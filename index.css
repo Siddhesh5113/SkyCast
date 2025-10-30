@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    transition: background 0.5s, color 0.5s;
+    overflow: hidden;
+    /* background-color: #0077ff; */
+}
+
+.container {
+    max-width: 400px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    background: #0077ff;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+.search-box {
+    margin: 20px 0;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    width: 70%;
+}
+
+.weather-box {
+    margin-top: 20px;
+}
+
+/* 🎯 Styles for the Dynamic Animation Canvas */
+#weatherAnimation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Styles for Motivational Quote */
+.quote-box {
+    margin-top: 30px;
+    padding: 10px;
+    font-style: italic;
+    font-size: 0.9em;
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Styles for the Forecast Slider */
+.forecast-container {
+    margin-top: 30px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+#forecast-slider {
+    display: flex; /* Arrange cards horizontally */
+    justify-content: space-around; /* Distribute space evenly */
+    overflow-x: auto; /* Enable sliding/scrolling if needed */
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.forecast-card {
+    min-width: 80px; /* Fixed width for each card */
+    padding: 10px 5px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.forecast-card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.forecast-card .day {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* Dark Mode Styles */
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark button {
+    background: #222;
+}
+
+body.dark .forecast-container {
+    background: rgba(255, 255, 255, 0.1);
+}
